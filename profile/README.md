@@ -26,14 +26,14 @@
 <!-- REPOS-START -->
 | Repositorio | Descripción | Lenguaje | Última actividad |
 |-------------|-------------|----------|:----------------:|
-| **mcaobra** | Pagina web de la planilla del asigobra | 🟨 `JavaScript` | 2026-11-23 |
-| **mcaobra_app** | — | 🟣 `Kotlin` | 2026-11-20 |
+| **Delfos** | — | 🟣 `Kotlin` | 2026-11-30 |
+| **demoreseller** | — | 🟨 `JavaScript` | 2026-11-30 |
+| **mcaobra_app** | — | 🟣 `Kotlin` | 2026-11-27 |
+| **admtec-web-frontend** | Front para el sistema de administracion de recursos tec | 🔷 `TypeScript` | 2026-11-26 |
+| **admtec-web-api** | Api para el sistema de administracion de recursos tecni | 🐘 `PHP` | 2026-11-26 |
+| **reimpresor** | — | ⚙️ `C++` | 2026-11-25 |
+| **mcaobra** | Pagina web de la planilla del asigobra | 🟨 `JavaScript` | 2026-11-25 |
 | **prgdmugjs** | Cliente para comunicación con servidores DMUG en NodeJs | 🟨 `JavaScript` | 2026-11-20 |
-| **menussh** | Menussh interactivo para ingresar a clientes | 🐍 `Python` | 2026-11-19 |
-| **nove** | Versionador y depliegue de fuentes | 🐍 `Python` | 2026-11-18 |
-| **mp-admin-frontend** | Frontend admin para gestión multi-cliente de MercadoPag | 🌐 `HTML` | 2026-11-18 |
-| **triarius-central** | — | 🟨 `JavaScript` | 2026-11-18 |
-| **triariusjs** | Nueva version Triarius en NodeJs | 🟨 `JavaScript` | 2026-11-18 |
 <!-- REPOS-END -->
 
 > _Actualizado automáticamente · se muestran los 8 repos con más actividad reciente_
@@ -78,11 +78,11 @@
 <!-- CONTRIBUTORS-START -->
 | # | Usuario | Commits (30d) |
 |:-:|---------|:-------------:|
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/237035387?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@rguevara-mcanet](https://github.com/rguevara-mcanet) | **93** |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/86412565?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@NicoAguirreMca](https://github.com/NicoAguirreMca) | **25** |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/13697567?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@cygnus2k](https://github.com/cygnus2k) | **10** |
-| `4` | <img src="https://avatars.githubusercontent.com/u/227247987?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@aguevara-sudo](https://github.com/aguevara-sudo) | **5** |
-| `5` | <img src="https://avatars.githubusercontent.com/u/211538472?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@dwsdev21](https://github.com/dwsdev21) | **3** |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/237035387?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@rguevara-mcanet](https://github.com/rguevara-mcanet) | **164** |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/86412565?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@NicoAguirreMca](https://github.com/NicoAguirreMca) | **41** |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/13697567?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@cygnus2k](https://github.com/cygnus2k) | **8** |
+| `4` | <img src="https://avatars.githubusercontent.com/u/211538472?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@dwsdev21](https://github.com/dwsdev21) | **7** |
+| `5` | <img src="https://avatars.githubusercontent.com/u/227247987?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@aguevara-sudo](https://github.com/aguevara-sudo) | **3** |
 <!-- CONTRIBUTORS-END -->
 
 ---
