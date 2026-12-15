@@ -26,14 +26,14 @@
 <!-- REPOS-START -->
 | Repositorio | Descripción | Lenguaje | Última actividad |
 |-------------|-------------|----------|:----------------:|
-| **mp-admin-frontend** | Frontend admin para gestión multi-cliente de MercadoPag | 🌐 `HTML` | 2026-12-07 |
-| **mp-pos-api** | — | 🟨 `JavaScript` | 2026-12-07 |
-| **mp-admin-api** | Admin API para gestión multi-cliente de MercadoPago Poi | 🟨 `JavaScript` | 2026-12-07 |
-| **nove** | Versionador y depliegue de fuentes | 🐍 `Python` | 2026-12-04 |
-| **admtec-web-frontend** | Front para el sistema de administracion de recursos tec | 🔷 `TypeScript` | 2026-12-04 |
-| **admtec-web-api** | Api para el sistema de administracion de recursos tecni | 🐘 `PHP` | 2026-12-04 |
-| **prgdmugjs** | Cliente para comunicación con servidores DMUG en NodeJs | 🟨 `JavaScript` | 2026-12-02 |
-| **demoreseller** | — | 🟨 `JavaScript` | 2026-12-02 |
+| **Ulises_kotlin_backend** | — | 🟣 `Kotlin` | 2026-12-14 |
+| **Dionisio** | — | 🐘 `PHP` | 2026-12-14 |
+| **Ulises** | — | ⚙️ `C++` | 2026-12-14 |
+| **Ulises_kotlin_frontend** | — | 🟣 `Kotlin` | 2026-12-14 |
+| **mp-pos-api** | — | 🟨 `JavaScript` | 2026-12-14 |
+| **mp-admin-frontend** | Frontend admin para gestión multi-cliente de MercadoPag | 🌐 `HTML` | 2026-12-14 |
+| **mp-admin-api** | Admin API para gestión multi-cliente de MercadoPago Poi | 🟨 `JavaScript` | 2026-12-14 |
+| **kotlin_multiplataform** | — | 🟣 `Kotlin` | 2026-12-11 |
 <!-- REPOS-END -->
 
 > _Actualizado automáticamente · se muestran los 8 repos con más actividad reciente_
@@ -78,11 +78,11 @@
 <!-- CONTRIBUTORS-START -->
 | # | Usuario | Commits (30d) |
 |:-:|---------|:-------------:|
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/237035387?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@rguevara-mcanet](https://github.com/rguevara-mcanet) | **143** |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/86412565?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@NicoAguirreMca](https://github.com/NicoAguirreMca) | **47** |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/13697567?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@cygnus2k](https://github.com/cygnus2k) | **28** |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/237035387?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@rguevara-mcanet](https://github.com/rguevara-mcanet) | **179** |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/86412565?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@NicoAguirreMca](https://github.com/NicoAguirreMca) | **50** |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/13697567?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@cygnus2k](https://github.com/cygnus2k) | **31** |
 | `4` | <img src="https://avatars.githubusercontent.com/u/211538472?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@dwsdev21](https://github.com/dwsdev21) | **6** |
-| `5` | <img src="https://avatars.githubusercontent.com/u/227247987?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@aguevara-sudo](https://github.com/aguevara-sudo) | **2** |
+| `5` | <img src="https://avatars.githubusercontent.com/u/227247987?v=4&s=20" width="20" height="20" style="border-radius:50%"> [@aguevara-sudo](https://github.com/aguevara-sudo) | **5** |
 <!-- CONTRIBUTORS-END -->
 
 ---
